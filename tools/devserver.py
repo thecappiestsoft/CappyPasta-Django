@@ -1,4 +1,4 @@
-"""Serwer deweloperski: pliki statyczne + /kd/<funkcja> (silnik KapiDjango w lokalnym python3).
+"""Serwer deweloperski: pliki statyczne + /kd/<funkcja> (silnik CappyDjango w lokalnym python3).
 Strona otwarta jako http://localhost:8765/?kd=local używa silnika z serwera zamiast Pyodide (do testów bez internetu)."""
 import json
 import os

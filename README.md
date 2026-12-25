@@ -1,10 +1,10 @@
-# KapiPasta - Django 🐍🦫
+# CappyPasta - Django 🐍🦫
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiPasta – Django na CappySoft.pl](https://cappysoft.pl/2026/11/29/kapipasta-django/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – Django na CappySoft.pl](https://cappysoft.pl/2026/11/29/kapipasta-django/)
 
-Aplikacja do nauki **Django** z grywalizacją i kapibarą Kapi – pod egzamin zawodowy **INF.04**. Wygląda jak IDE – domyślnie **PyCharm**, do wyboru **Visual Studio Code** – ma **15 działów, 50 lekcji i 600 zadań** (PL + EN). Kod uczniów uruchamia się naprawdę, w przeglądarce: prawdziwy Python (Pyodide) i silnik **KapiDjango** – podzbiór Django 5.1 napisany w czystym Pythonie, z tymi samymi ścieżkami importów (`django.db.models`, `django.shortcuts`, `django.test`…).
+Aplikacja do nauki **Django** z grywalizacją i kapibarą Kapi – pod egzamin zawodowy **INF.04**. Wygląda jak IDE – domyślnie **PyCharm**, do wyboru **Visual Studio Code** – ma **15 działów, 50 lekcji i 600 zadań** (PL + EN). Kod uczniów uruchamia się naprawdę, w przeglądarce: prawdziwy Python (Pyodide) i silnik **CappyDjango** – podzbiór Django 5.1 napisany w czystym Pythonie, z tymi samymi ścieżkami importów (`django.db.models`, `django.shortcuts`, `django.test`…).
 
-Siostrzane aplikacje: **KapiPasta - Python**, **KapiPasta - C#** i **KapiPasta - React** (ta sama kapibara, ten sam system XP, odznak, ocen i panelu nauczyciela).
+Siostrzane aplikacje: **CappyPasta - Python**, **CappyPasta - C#** i **CappyPasta - React** (ta sama kapibara, ten sam system XP, odznak, ocen i panelu nauczyciela).
 
 To statyczna strona: bez serwera, bez bazy i bez kroku budowania w przeglądarce. Wystarczy GitHub Pages.
 
@@ -64,10 +64,10 @@ js/
   seal.js                   ← plombowanie odpowiedzi (skróty + zaciemnienie)
   kd.js                     ← klient silnika: Web Worker z Pyodide (albo ?kd=local – serwer deweloperski)
   data/course.js            ← WYGENEROWANY kurs (nie edytuj ręcznie)
-  data/engine.js            ← WYGENEROWANE pliki silnika KapiDjango (ładowane do Pyodide)
+  data/engine.js            ← WYGENEROWANE pliki silnika CappyDjango (ładowane do Pyodide)
 python/
   kapidjango/kapi.py        ← most JS ↔ Python: boot, manage, http, check, shell, render_template
-  kapidjango/django/…       ← silnik KapiDjango (podzbiór Django 5.1)
+  kapidjango/django/…       ← silnik CappyDjango (podzbiór Django 5.1)
   tests/test_engine.py      ← test regresji silnika („ENGINE OK”)
 content/
   00_helpers.js             ← pomocnicze funkcje treści (T, QZ, OUT, TPL, RESP, SHELL, FILL, BUG, CODE, DJ, EX, PROJ, APP…)
@@ -77,7 +77,7 @@ tools/
   build.js                  ← sprawdza CAŁY kurs (PL i EN) w silniku i zapisuje js/data/course.js i engine.js
   kdserver.py               ← silnik dla build.js (python3, protokół JSON-lines)
   devserver.py              ← serwer deweloperski: pliki + /kd/<funkcja> (tryb ?kd=local bez Pyodide)
-  bundle.js                 ← wersja jednoplikowa: dist/kapipasta-django.html
+  bundle.js                 ← wersja jednoplikowa: dist/cappypasta-django.html
 .github/workflows/verify.yml← CI: test silnika i sprawdzenie kursu przy każdym pushu
 ```
 
@@ -93,13 +93,13 @@ Przy pierwszym uruchomieniu przeglądarka pobiera Pyodide 0.26.4 z CDN jsDelivr 
 python3 tools/devserver.py 8765  # → http://localhost:8765/?kd=local
 ```
 
-Strona działa też po otwarciu `dist/kapipasta-django.html` bezpośrednio z dysku (wersja jednoplikowa; Pyodide nadal z CDN).
+Strona działa też po otwarciu `dist/cappypasta-django.html` bezpośrednio z dysku (wersja jednoplikowa; Pyodide nadal z CDN).
 
 ## Publikacja na GitHub Pages
 
-1. Wrzuć zawartość katalogu do repozytorium `KapiPasta-Django`.
+1. Wrzuć zawartość katalogu do repozytorium `CappyPasta-Django`.
 2. *Settings → Pages → Deploy from a branch → `main` / `(root)`*.
-3. Po minucie strona jest pod `https://<użytkownik>.github.io/KapiPasta-Django/`.
+3. Po minucie strona jest pod `https://<użytkownik>.github.io/CappyPasta-Django/`.
 
 ## Edycja treści (lekcje i zadania)
 
@@ -137,7 +137,7 @@ Build **uruchamia każdy przykład, każdy quiz i każde rozwiązanie** w obu j�
 
 W skryptach `check` są dostępne: `client` (klient testowy Django), `Client`, `assertContains`, `assertNotContains`, `assertRedirects`, `assertTemplateUsed`, `assertFormError`, `assertInHTML`, `assertJSONEqual`, `assertHTMLEqual`, `read(ścieżka)`, `exists(ścieżka)`, `ROOT`. Nieudana asercja (`assert warunek, 'komunikat'`) to podpowiedź dla ucznia.
 
-## Silnik KapiDjango – zakres i uproszczenia
+## Silnik CappyDjango – zakres i uproszczenia
 
 - **ORM** na `sqlite3` w pamięci: pola (w tym ForeignKey, ManyToMany, FileField), lookupy, `Q`, `F`, `aggregate`/`annotate`, `select_related` (JOIN), relacje odwrotne, `on_delete`, `get_or_create`, `update_or_create`, `bulk_create`, `raw`.
 - **Migracje:** prawdziwe pliki migracji, tabela `django_migrations`, `makemigrations`, `migrate` (także cofanie), `showmigrations`, `sqlmigrate`. W zadaniach baza powstaje od razu z modeli (jak baza testowa), w terminalu – tylko z wykonanych migracji.
@@ -186,7 +186,7 @@ Pełna ochrona wymaga serwera (sprawdzanie przez API, podpisany postęp, konta) 
 ## Jeden plik
 
 ```bash
-node tools/build.js && node tools/bundle.js   # → dist/kapipasta-django.html
+node tools/build.js && node tools/bundle.js   # → dist/cappypasta-django.html
 ```
 
 ## Licencja

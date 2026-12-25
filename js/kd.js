@@ -1,5 +1,5 @@
-/* ================= KapiDjango w przeglądarce =================
-   Pyodide (Python 3.12 w WebAssembly) w Web Workerze + silnik KapiDjango (python/kapidjango, wbudowany w js/data/engine.js).
+/* ================= CappyDjango w przeglądarce =================
+   Pyodide (Python 3.12 w WebAssembly) w Web Workerze + silnik CappyDjango (python/kapidjango, wbudowany w js/data/engine.js).
    API (wszystko asynchroniczne, wyniki to zwykłe obiekty):
      KD.manage(files, argv, stdin)            – python manage.py … / django-admin …
      KD.http(files, {method, path, data, …})  – żądanie z wbudowanej przeglądarki / Postmana

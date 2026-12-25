@@ -565,7 +565,7 @@ textarea.w-input{resize:none}
 .skills td.wrap{white-space:normal;min-width:260px}
 .cin{color:#e5c07b}.term .cin{color:var(--warn)}
 
-/* ===== KapiPasta React: syntax extras ===== */
+/* ===== CappyPasta React: syntax extras ===== */
 .code .xt,.ed-hl .xt{color:var(--c-xt)}.code .xa{color:var(--c-xa)}
 .opts.mono .opt{align-items:flex-start}.opts.mono .opt pre{margin:0;font-family:'JetBrains Mono',monospace;font-size:12.5px;white-space:pre-wrap;text-align:left}
 /* live browser preview */
@@ -616,7 +616,7 @@ textarea.w-input{resize:none}
 .hreq pre,.hres pre{margin:4px 0 0;font-size:12px;white-space:pre-wrap}.hres b.st2{color:#2e9e5b}.hres b.st4{color:#d97706}.hres b.st5{color:#d14343}.hres b.st3{color:#2d7fd3}
 .tb-logo .lg svg{display:block}.tb-logo .lg{background:#20232a!important}
 
-/* ===== KapiPasta - Django: pliki, Run, terminal, przeglądarka, baza ===== */
+/* ===== CappyPasta - Django: pliki, Run, terminal, przeglądarka, baza ===== */
 .fi.py{background:#3572a5;color:#ffd43b;font-size:9px}.fi.html{background:#e44d26;color:#fff}.fi.db,.fi.img,.fi.txt{background:none;font-size:11px}
 .ide-vscode .fi.py{color:#3572a5}.ide-vscode .fi.html{color:#e44d26}
 .run{border:1px solid var(--line);border-radius:6px;overflow:hidden;margin:10px 0;background:var(--con)}

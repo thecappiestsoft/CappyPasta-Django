@@ -7,7 +7,7 @@ const HATS = {
   // cleric: golden halo
   cleric: '<ellipse cx="96" cy="14" rx="20" ry="5.5" fill="none" stroke="#f2c14e" stroke-width="3.2"/><ellipse cx="96" cy="14" rx="20" ry="5.5" fill="none" stroke="#fff3c4" stroke-width="1" opacity=".8"/>'
 };
-// klimaty KapiPasta - Django
+// klimaty CappyPasta - Django
 HATS.informatyk = '<path d="M82 25 Q97 13 114 31" stroke="#2b2f36" stroke-width="4.5" fill="none" stroke-linecap="round"/>';
 HATS.lekarz = '<path d="M76 34 Q94 10 113 30 L111 35 Q94 24 78 38 Z" fill="#ffffff" stroke="#b0bec5" stroke-width="1.2"/><rect x="91" y="24.9" width="6" height="2.2" fill="#e5534b"/><rect x="92.9" y="23" width="2.2" height="6" fill="#e5534b"/>';
 HATS.sprzedawca = '<path d="M76 34 Q95 8 114 31 Z" fill="#e5534b"/><path d="M108 30 Q126 28 131 35 Q118 35 106 33 Z" fill="#a62a24"/><circle cx="95" cy="19" r="2.6" fill="#a62a24"/>';

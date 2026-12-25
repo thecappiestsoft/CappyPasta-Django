@@ -1,14 +1,14 @@
-# KapiPasta - Django – kontekst do nowej rozmowy
+# CappyPasta - Django – kontekst do nowej rozmowy
 
-Gamifikowana aplikacja do nauki **Django** z kapibarą Kapi. Przygotowuje do egzaminu zawodowego **INF.04**, do części o aplikacjach internetowych po stronie serwera. **Uczy tylko Django.** Python pojawia się tylko w kodzie Django, np. w logice widoków. Nie ma działów z JavaScriptem, jQuery, Angularem, Reactem ani WordPressem (React jest w KapiPasta React). Jest siostrzaną aplikacją KapiPasta - Python (`thecappiestsoft/KapiPasta-Python`), KapiPasta - C# (`thecappiestsoft/KapiPasta-CS`) i KapiPasta React (`thecappiestsoft/KapiPasta-React`). Ma tę samą kapibarę, ten sam system XP, odznak i ocen oraz ten sam panel nauczyciela.
+Gamifikowana aplikacja do nauki **Django** z kapibarą Kapi. Przygotowuje do egzaminu zawodowego **INF.04**, do części o aplikacjach internetowych po stronie serwera. **Uczy tylko Django.** Python pojawia się tylko w kodzie Django, np. w logice widoków. Nie ma działów z JavaScriptem, jQuery, Angularem, Reactem ani WordPressem (React jest w CappyPasta React). Jest siostrzaną aplikacją CappyPasta - Python (`thecappiestsoft/CappyPasta-Python`), CappyPasta - C# (`thecappiestsoft/CappyPasta-CS`) i CappyPasta React (`thecappiestsoft/CappyPasta-React`). Ma tę samą kapibarę, ten sam system XP, odznak i ocen oraz ten sam panel nauczyciela.
 
-Repozytorium: `thecappiestsoft/KapiPasta-Django`. Kod aplikacji pochodzi z KapiPasta-React (najnowsza struktura: `content/*.js`, `js/seal.js`, `tools/build.js`). Silnik KapiReact zastępuje w niej **KapiDjango** (Python w przeglądarce).
+Repozytorium: `thecappiestsoft/CappyPasta-Django`. Kod aplikacji pochodzi z CappyPasta-React (najnowsza struktura: `content/*.js`, `js/seal.js`, `tools/build.js`). Silnik CappyReact zastępuje w niej **CappyDjango** (Python w przeglądarce).
 
 ## Aplikacja
 
 * Statyczna strona na GitHub Pages, bez serwera i bez bazy. Stopka: „© 2026 CappySoft.pl”.
 * Kod ucznia uruchamia się naprawdę, w przeglądarce, przez **Pyodide** (Python 3.12 w WebAssembly, w Web Workerze, z limitem kroków na pętle nieskończone).
-* **KapiDjango** (`python/kapidjango/`) to lekki pakiet w czystym Pythonie z podzbiorem API Django pod tymi samymi importami. Uczeń pisze więc `from django.db import models`, `from django.shortcuts import render` i tak dalej, czyli kod identyczny z prawdziwym Django 5.x. Silnik obejmuje:
+* **CappyDjango** (`python/kapidjango/`) to lekki pakiet w czystym Pythonie z podzbiorem API Django pod tymi samymi importami. Uczeń pisze więc `from django.db import models`, `from django.shortcuts import render` i tak dalej, czyli kod identyczny z prawdziwym Django 5.x. Silnik obejmuje:
   * `django.http`: HttpResponse, JsonResponse, redirect, Http404, statusy;
   * `django.urls`: path i konwertery, include, name, reverse;
   * szablony DTL: zmienne, filtry, `if`/`for`/`url`/`csrf_token`, dziedziczenie szablonów, `static`, autoescape;
@@ -18,8 +18,8 @@ Repozytorium: `thecappiestsoft/KapiPasta-Django`. Kod aplikacji pochodzi z KapiP
   * CSRF, upload plików (`request.FILES`, wirtualny `MEDIA_ROOT`), `django.test.Client` i `TestCase`;
   * `manage.py` w terminalu: `runserver`, `makemigrations`, `migrate`, `createsuperuser`, `test`, `shell`.
 * Te same pliki silnika uruchamia `tools/build.js` (przez lokalne `python3`) przy budowaniu. Każdy przykład, odpowiedź quizu i rozwiązanie jest więc sprawdzane tym samym kodem, który działa u ucznia.
-* Strona wyrenderowana przez Django pokazuje się w podglądzie przeglądarki (iframe `srcdoc`, bez uruchamiania skryptów). Linki i formularze w podglądzie wysyłają żądania do KapiDjango.
-* Wygląd IDE: domyślnie **PyCharm**, do wyboru **VS Code**. Wygląd PyCharma jest przejęty z KapiPasta-Python. Motyw jasny lub ciemny (przełącznik z samymi ikonami), język PL | EN.
+* Strona wyrenderowana przez Django pokazuje się w podglądzie przeglądarki (iframe `srcdoc`, bez uruchamiania skryptów). Linki i formularze w podglądzie wysyłają żądania do CappyDjango.
+* Wygląd IDE: domyślnie **PyCharm**, do wyboru **VS Code**. Wygląd PyCharma jest przejęty z CappyPasta-Python. Motyw jasny lub ciemny (przełącznik z samymi ikonami), język PL | EN.
 * Panele jak w prawdziwym środowisku:
   * drzewo projektu (`projekt/settings.py`, `urls.py`, `aplikacja/models.py`, `views.py`, `templates/…`);
   * terminal z `python manage.py …`;
@@ -95,7 +95,7 @@ Razem 50 lekcji i 600 zadań.
 * Funkcje panelu:
   * import plików postępu, tabela klasy, oceny działów, szczegóły ucznia i eksport CSV;
   * edycja progów ocen;
-  * weryfikacja rozwiązań: uruchamia kod ucznia z pliku postępu w KapiDjango;
+  * weryfikacja rozwiązań: uruchamia kod ucznia z pliku postępu w CappyDjango;
   * kolumna 🛡️ wiarygodności.
 * Odblokowanie działów: kod `KAPI-<maska>-<suma>` albo link `#unlock-kapi-…`. Uczeń wpisuje kod w Ustawieniach, a nowy kod zastępuje poprzedni.
 
@@ -106,12 +106,12 @@ Razem 50 lekcji i 600 zadań.
 
 ## Sposób pracy
 
-* Przed każdym commitem uruchom pełny `node tools/build.js`, nie samo `--check`. Build wywołuje `python3` (3.12+, bez instalowania Django) i sprawdza wszystkie zadania silnikiem KapiDjango. CI sprawdza, czy `js/data/course.js` jest aktualny.
+* Przed każdym commitem uruchom pełny `node tools/build.js`, nie samo `--check`. Build wywołuje `python3` (3.12+, bez instalowania Django) i sprawdza wszystkie zadania silnikiem CappyDjango. CI sprawdza, czy `js/data/course.js` jest aktualny.
 * Zmiany wchodzą przez gałąź, PR i merge (squash) do `main`. GitHub Pages wdraża się automatycznie.
-* Wersja w jednym pliku: `node tools/bundle.js` tworzy `dist/kapipasta-django.html`. Pyodide i tak ładuje się z CDN.
+* Wersja w jednym pliku: `node tools/bundle.js` tworzy `dist/cappypasta-django.html`. Pyodide i tak ładuje się z CDN.
 * Opublikowana strona jest dostępna w Claude (artefakt).
 
-## Rozwiązane (przejęte z KapiPasta-React)
+## Rozwiązane (przejęte z CappyPasta-React)
 
 * W Ustawieniach ucznia nie ma już przełącznika „Odblokuj wszystkie rozdziały”. Odblokowuje tylko nauczyciel, kodem albo linkiem.
 * Progi ocen ustawione w panelu nauczyciela jadą w kodzie odblokowania (`KAPI-<maska>-G<progi>-<suma>`), więc uczniowie liczą oceny tak samo jak nauczyciel.

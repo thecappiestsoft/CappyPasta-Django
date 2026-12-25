@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-/* Build & verify KapiPasta - Django course content.
+/* Build & verify CappyPasta - Django course content.
    Reads content/*.js (bilingual: T('polski', 'English') and «polski|English»), RUNS every example, quiz, fill-in,
-   bug and solution with the same engine the browser uses (KapiDjango: python/kapidjango, here through local python3),
+   bug and solution with the same engine the browser uses (CappyDjango: python/kapidjango, here through local python3),
    writes js/data/course.js (sealed answers) and js/data/engine.js (engine files for Pyodide).
    Usage:  node tools/build.js            # verify + build
            node tools/build.js --check    # verify only (exit 1 on problems; CI)

@@ -1,4 +1,4 @@
-"""KapiDjango – most między aplikacją (JS) a silnikiem Django w Pythonie.
+"""CappyDjango – most między aplikacją (JS) a silnikiem Django w Pythonie.
 
 Ten sam plik działa w przeglądarce (Pyodide) i w tools/build.js (lokalne python3).
 Wszystkie funkcje publiczne zwracają słowniki gotowe do zamiany na JSON.

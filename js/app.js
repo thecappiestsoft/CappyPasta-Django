@@ -1,4 +1,4 @@
-/* ================= KapiPasta - Django ================= */
+/* ================= CappyPasta - Django ================= */
 const LS = 'djkapi-v1', LST = 'djkapi-teacher-v1';
 const DEF = { onboarded: false, name: '', cls: '', stage: 1, theme: 'informatyk', ide: 'pycharm', mode: null, lang: 'pl', sound: true, unlockedCh: [], grades: null,
   xp: 0, done: {}, stars: {}, badges: {}, streak: { last: '', n: 0 }, today: { d: '', xp: 0 }, combo: 0, bestCombo: 0, codeRuns: 0, sbRuns: 0, drafts: {}, proofs: {}, time: {}, away: {}, appMs: 0, clip: {}, clipA: { c: 0, p: 0 }, rc: {}, rcA: 0, leaves: 0, leaveMs: 0, created: 0, lastSeen: 0 };
@@ -354,7 +354,7 @@ function filesBlock(key, files, o = {}) {
 }
 function fileTabs(key, files, cur) { return `<div class="ftabs">${Object.keys(files).map(f => `<button class="ftab ${f === cur ? 'on' : ''}" data-act="ftab" data-a="${key}|${esc(f)}">${fileIco(f)} ${esc(f)}</button>`).join('')}</div>`; }
 
-/* ===== running code (KapiDjango: Python + Django in Pyodide, js/kd.js) ===== */
+/* ===== running code (CappyDjango: Python + Django in Pyodide, js/kd.js) ===== */
 const RUNS = {};          // key -> { kind, files, url, hist, net, log, page, mig, server }
 const RS = {};            // key -> persistent browser state between re-renders
 const defName = kind => (kind === 'py' ? 'main.py' : 'sklep/views.py');
@@ -400,7 +400,7 @@ function djPanel(key, o = {}) {
   const R = RS[key] || (RS[key] = { url: o.path || '/', hist: [], net: [], log: '', cookies: {}, session: null });
   const pm = o.postman ? postmanHtml(key) : '';
   const term = o.terminal ? '' : `<div class="run" id="run-${key}"><div class="run-h"><span class="ri">▶</span> ${tr('runTitle')}: <b>runserver</b><span class="sp"></span><span class="kdst">${kdBadge()}</span><button class="btn sm" data-act="runagain" data-a="${key}" title="Rerun">↻</button></div><pre class="run-out small" id="con-${key}"><span class="cmd">${esc(promptStr())}python manage.py runserver</span>\n${esc(RUNSERVER_BANNER())}${ansiHtml(R.log)}</pre></div>`;
-  return `${term}<div class="pv" id="pvw-${key}"><div class="pv-bar"><span class="pv-dots"><i></i><i></i><i></i></span><span class="pv-tab">🦫 <span id="ptitle-${key}">KapiPasta</span></span><span class="sp"></span><span id="rst-${key}"></span></div>
+  return `${term}<div class="pv" id="pvw-${key}"><div class="pv-bar"><span class="pv-dots"><i></i><i></i><i></i></span><span class="pv-tab">🦫 <span id="ptitle-${key}">CappyPasta</span></span><span class="sp"></span><span id="rst-${key}"></span></div>
 <div class="pv-url"><button class="btn sm ghost" data-act="pvback" data-a="${key}" title="Back">←</button><button class="btn sm ghost" data-act="pvreload" data-a="${key}" title="Reload">↻</button><span class="pv-host">127.0.0.1:8000</span><input class="pv-path" id="url-${key}" value="${esc(R.url)}" data-key="${key}" spellcheck="false" autocomplete="off"><button class="btn sm ghost" data-act="pvgo" data-a="${key}">↵</button></div>
 <iframe class="pv-frame" id="pv-${key}" title="preview"></iframe>
 <details class="pv-con" ${R.devOpen ? 'open' : ''} data-key="${key}"><summary>🧰 DevTools</summary><div id="dev-${key}">${devHtml(key)}</div></details></div>${pm}
@@ -430,7 +430,7 @@ function setFrame(key, html, title) {
   const fr = document.getElementById('pv-' + key); if (!fr) return;
   fr.onload = () => { try { wireFrame(key, fr); const h = fr.contentDocument.body.scrollHeight; fr.style.height = Math.max(120, Math.min(560, h + 28)) + 'px'; } catch (e) { } };
   fr.srcdoc = html;
-  const tt = document.getElementById('ptitle-' + key); if (tt) tt.textContent = title || 'KapiPasta';
+  const tt = document.getElementById('ptitle-' + key); if (tt) tt.textContent = title || 'CappyPasta';
 }
 function wireFrame(key, fr) {
   const d = fr.contentDocument; if (!d) return;
@@ -621,13 +621,13 @@ function modeBtn() { return `<button class="tb-btn" data-act="mode" title="${S.m
 function langSeg() { return `<div class="seg" role="group" aria-label="language"><button class="${S.lang === 'pl' ? 'on' : ''}" data-act="lang" data-a="pl">PL</button><button class="${S.lang === 'en' ? 'on' : ''}" data-act="lang" data-a="en">EN</button></div>`; }
 function frame(inner) {
   const C = course();
-  const proj = V.view === 'lesson' ? chName(C[V.ci]) : 'KapiPasta';
+  const proj = V.view === 'lesson' ? chName(C[V.ci]) : 'CappyPasta';
   const ob = S.onboarded;
   const menu = (S.ide === 'pycharm' ? tr('vsMenu') : tr('vscMenu')).map(m => `<span>${m}</span>`).join('');
   const navBtns = ob ? `<button class="tb-btn ${V.view === 'sandbox' ? 'on' : ''}" data-act="go" data-a="sandbox" title="${tr('sandbox')}">🏖️</button><button class="tb-btn ${V.view === 'profile' ? 'on' : ''}" data-act="go" data-a="profile" title="${tr('profile')}">🏅</button><button class="tb-btn" data-act="progress" title="${tr('progress')}">💾</button><button class="tb-btn ${V.view === 'teacher' ? 'on' : ''}" data-act="go" data-a="teacher" title="${tr('teacher')}">🧑‍🏫</button>` : '';
   const titlebar = `<header class="titlebar">
  <button class="tb-btn menu-btn" data-act="drawer" aria-label="menu">☰</button>
- <button class="tb-logo" data-act="go" data-a="welcome"><span class="lg">${LOGO_SVG}</span><span class="tb-name">KapiPasta - Django</span></button>
+ <button class="tb-logo" data-act="go" data-a="welcome"><span class="lg">${LOGO_SVG}</span><span class="tb-name">CappyPasta - Django</span></button>
  <nav class="menubar desk-only">${menu}</nav>
  ${S.ide === 'pycharm' ? `<span class="vs-search desk-only">🔍 ${S.lang === 'pl' ? 'Szukaj wszędzie' : 'Search Everywhere'} (Shift Shift)</span><span class="tb-proj desk-only">${esc(proj)}</span>` : `<span class="vsc-cmd desk-only">🔍 ${esc(proj)}</span>`}
  <span class="tb-sp"></span>
@@ -682,7 +682,7 @@ function treeHtml() {
   const title = S.ide === 'pycharm' ? tr('solExp') : tr('explorer');
   let h = `<div class="pane-title"><span>${title}</span><span class="chip">${tr('st' + S.stage)}</span></div><ul class="tree">`;
   if (S.ide === 'pycharm') h += `<li class="open"><div data-act="go" data-a="welcome"><span class="tw">▶</span><span class="sln">📁</span> <span class="nm"><b>kapipasta-django</b> <span class="muted">C:\\PycharmProjects</span></span></div><ul>`;
-  else h += `<li class="open"><div data-act="go" data-a="welcome"><span class="tw">▶</span><span class="nm"><b>KAPIPASTA-DJANGO</b></span></div><ul>`;
+  else h += `<li class="open"><div data-act="go" data-a="welcome"><span class="tw">▶</span><span class="nm"><b>CAPPYPASTA-DJANGO</b></span></div><ul>`;
   C.forEach((ch, ci) => {
     const p = chapProg(ch), ul = unlocked(ci), open = V.open[ch.id];
     h += `<li class="${open ? 'open' : ''} ${ul ? '' : 'lock'}"><div data-act="${ul ? 'fold' : 'locked'}" data-a="${ch.id}"><span class="tw">▶</span>${ul ? chIcon(ch) : '🔒'} <span class="nm">${String(ci + 1).padStart(2, '0')}_${esc(chName(ch))}</span>${chapStars(ch) ? chapGradeHtml(ch) : `<span class="pct">${Math.round(p.p * 100)}%</span>`}</div>`;
@@ -1170,7 +1170,7 @@ async function saveFile(filename, data, mime = 'text/plain') {
 function fileName() { return `kapipasta-django-${(S.name || 'uczen').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\w-]+/g, '_')}${S.cls ? '-' + S.cls.replace(/[^\w-]+/g, '') : ''}-${todayStr()}.txt`; }
 async function progressModal() {
   const code = await encodeProgress(payload());
-  const fileTxt = `# KapiPasta - Django – ${S.lang === 'en' ? 'student progress (encoded file, do not edit)' : 'postęp ucznia (plik zakodowany, nie edytuj)'}\n# ${S.name}${S.cls ? ' / ' + S.cls : ''} · ${new Date().toLocaleString()}\n${code.match(/.{1,76}/g).join('\n')}\n`;
+  const fileTxt = `# CappyPasta - Django – ${S.lang === 'en' ? 'student progress (encoded file, do not edit)' : 'postęp ucznia (plik zakodowany, nie edytuj)'}\n# ${S.name}${S.cls ? ' / ' + S.cls : ''} · ${new Date().toLocaleString()}\n${code.match(/.{1,76}/g).join('\n')}\n`;
   window._PF = fileTxt;
   modal(`<div class="mh">💾 ${tr('progress')}<button class="btn sm ghost" data-act="close">✕</button></div><div class="mb">
 <h3>📤 ${tr('expTitle')}</h3><p class="muted">${tr('expDesc')}</p><p class="muted" style="font-size:12px">ℹ️ ${tr('awayInfo')}</p>

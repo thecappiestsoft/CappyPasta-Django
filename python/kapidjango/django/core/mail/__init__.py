@@ -1,4 +1,4 @@
-"""Poczta: w KapiDjango wiadomości trafiają do django.core.mail.outbox (jak w testach Django)."""
+"""Poczta: w CappyDjango wiadomości trafiają do django.core.mail.outbox (jak w testach Django)."""
 outbox = []
 
 

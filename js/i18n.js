@@ -1,6 +1,6 @@
 const UI = {
 pl: {
-  app: 'KapiPasta React', tagline: 'Naucz się Reacta z kapibarą Kapi',
+  app: 'CappyPasta React', tagline: 'Naucz się Reacta z kapibarą Kapi',
   hello: 'Cześć, {name}!', yourName: 'Jak masz na imię?', namePh: 'np. Ola', classPh: 'np. 4TP (opcjonalnie)', yourClass: 'Klasa',
   intro: 'Jestem Kapi <i class=cpy></i> i razem przejdziemy przez nowoczesny JavaScript, Reacta i cały stos MERN – od <code>map</code> i <code>async/await</code>, przez komponenty i hooki, po Express, MongoDB, Next.js i CMS. Zdobywaj XP, odznaki i poziomy!',
   chooseStage: 'Wybierz etap nauki', chooseTheme: 'Wybierz klimat przygody', chooseIde: 'Wybierz wygląd IDE', start: 'Zaczynamy! 🚀', teacherLink: '🧑‍🏫 Jestem nauczycielem',
@@ -16,7 +16,7 @@ pl: {
   why: 'Dlaczego?', showAns: 'Pokaż odpowiedź', showSol: 'Pokaż rozwiązanie', hint: '💡 Podpowiedź', solution: 'Rozwiązanie', fixIs: 'Poprawka:',
   compTalks: '🛠️ Błąd składni (kod się nie uruchomi):', exTalks: '💥 Program zatrzymał się z błędem:', logicBug: '😕 Kod działa, ale robi coś innego, niż powinien.', prints: 'Wypisuje:', shows: 'Wyświetla:', clickLine: 'Kliknij linię z błędem 👇',
   run: '▶ Uruchom', reset: '↺ Od nowa', outTitle: 'Konsola', running: 'działa', finished: 'zakończono', stopped: 'zatrzymano', listening: 'nasłuchuje',
-  rtReady: 'Node 22 · React 19', rtNote: 'KapiReact – Node, React, Express i MongoDB symulowane w przeglądarce', devConsole: 'Konsola (DevTools)', sc_preview: 'Podgląd działa na żywo – kliknij ▶ Uruchom nad kodem.',
+  rtReady: 'Node 22 · React 19', rtNote: 'CappyReact – Node, React, Express i MongoDB symulowane w przeglądarce', devConsole: 'Konsola (DevTools)', sc_preview: 'Podgląd działa na żywo – kliknij ▶ Uruchom nad kodem.',
   test: 'Test {i}', testOk: 'zaliczony', input: 'Wejście', expected: 'Oczekiwano', got: 'Otrzymano', allOk: 'Wszystkie testy zaliczone!', noOut: '(brak wyniku)', checkFail: 'Sprawdzenie nie przeszło:',
   lineN: 'Linia {n}', timeout: 'Program działa za długo – może pętla nieskończona?',
   done: 'Ukończono!', doneSub: 'Zdobyte XP: {xp}', nextLesson: 'Następna lekcja →', backMap: 'Wróć do mapy', again: 'Powtórz',
@@ -26,7 +26,7 @@ pl: {
   badges: 'Odznaki', stats: 'Statystyki', tasksDone: 'Zadania', accuracy: 'Za 1. razem', bestCombo: 'Najlepsza seria', codeRuns: 'Uruchomienia kodu',
   expTitle: 'Zapisz postęp', expDesc: 'Twój postęp zostanie zapisany w zakodowanym pliku. Wyślij go nauczycielowi albo wczytaj na innym urządzeniu.',
   dlFile: '💾 Pobierz plik', copyCode: '📋 Kopiuj kod', copied: 'Skopiowano!', saved: 'Zapisano plik', dlNo: 'Pobieranie plików nie działa w tym widoku – skopiuj kod i wyślij go nauczycielowi.',
-  impTitle: 'Wczytaj postęp', impDesc: 'Wybierz plik postępu albo wklej kod.', pickFile: '📂 Wybierz plik', pasteCode: 'Wklej kod postępu…', load: 'Wczytaj', badCode: 'To nie jest poprawny plik postępu KapiPasta - Django albo został zmieniony.',
+  impTitle: 'Wczytaj postęp', impDesc: 'Wybierz plik postępu albo wklej kod.', pickFile: '📂 Wybierz plik', pasteCode: 'Wklej kod postępu…', load: 'Wczytaj', badCode: 'To nie jest poprawny plik postępu CappyPasta - Django albo został zmieniony.',
   impQ: 'Wczytać postęp „{name}” ({xp} XP)? Obecny postęp na tym urządzeniu zostanie zastąpiony.', impOk: 'Postęp wczytany!',
   tPinSet: 'Ustal PIN nauczyciela (min. 6 cyfr)', tPinWait: 'Za dużo prób. Spróbuj ponownie za {s} s.', tIntegrity: 'Wiarygodność postępu', timeSpent: 'Czas', perfectTip: 'Bezbłędnie! Wszystkie zadania za pierwszym razem', chapGradeTip: 'Ocena działu: {g} · zadania {d}/{n} ({p}%)', chapGrades: 'Oceny z działów',
   tGrades: 'Progi ocen', tGradesD: 'Najmniejszy procent zrobionych zadań działu potrzebny na ocenę. Po zapisaniu progi trafiają do kodu i linku odblokowania (sekcja niżej) – uczniowie, którzy wpiszą ten kod, widzą Twoją skalę. Bez kodu obowiązuje skala domyślna.', tGradesReset: 'Domyślne', tGrade: 'Ocena', tGradesBad: 'Progi muszą rosnąć: 2 < 3 < 4 < 5 < 6',
@@ -55,7 +55,7 @@ pl: {
   hint_Error: 'Przeczytaj komunikat błędu – zwykle mówi dokładnie, co jest nie tak.'
 },
 en: {
-  app: 'KapiPasta React', tagline: 'Learn React with Kapi the capybara',
+  app: 'CappyPasta React', tagline: 'Learn React with Kapi the capybara',
   hello: 'Hi, {name}!', yourName: "What's your name?", namePh: 'e.g. Alex', classPh: 'e.g. 12B (optional)', yourClass: 'Class',
   intro: "I'm Kapi <i class=cpy></i> and together we'll go through modern JavaScript, React and the whole MERN stack – from <code>map</code> and <code>async/await</code>, through components and hooks, to Express, MongoDB, Next.js and a CMS. Earn XP, badges and levels!",
   chooseStage: 'Choose your stage', chooseTheme: 'Choose your adventure', chooseIde: 'Choose your IDE look', start: "Let's go! 🚀", teacherLink: "🧑‍🏫 I'm a teacher",
@@ -71,7 +71,7 @@ en: {
   why: 'Why?', showAns: 'Show answer', showSol: 'Show solution', hint: '💡 Hint', solution: 'Solution', fixIs: 'Fix:',
   compTalks: "🛠️ Syntax error (the code won't run):", exTalks: '💥 The program stopped with an error:', logicBug: '😕 The code runs, but it does something different than it should.', prints: 'It prints:', shows: 'It shows:', clickLine: 'Click the buggy line 👇',
   run: '▶ Run', reset: '↺ Reset', outTitle: 'Console', running: 'running', finished: 'finished', stopped: 'stopped', listening: 'listening',
-  rtReady: 'Node 22 · React 19', rtNote: 'KapiReact – Node, React, Express and MongoDB simulated in your browser', devConsole: 'Console (DevTools)', sc_preview: 'The preview is live – press ▶ Run above the code.',
+  rtReady: 'Node 22 · React 19', rtNote: 'CappyReact – Node, React, Express and MongoDB simulated in your browser', devConsole: 'Console (DevTools)', sc_preview: 'The preview is live – press ▶ Run above the code.',
   test: 'Test {i}', testOk: 'passed', input: 'Input', expected: 'Expected', got: 'Got', allOk: 'All tests passed!', noOut: '(no output)', checkFail: 'Check failed:',
   lineN: 'Line {n}', timeout: 'The program runs too long – maybe an infinite loop?',
   done: 'Completed!', doneSub: 'XP earned: {xp}', nextLesson: 'Next lesson →', backMap: 'Back to map', again: 'Repeat',
@@ -81,7 +81,7 @@ en: {
   badges: 'Badges', stats: 'Stats', tasksDone: 'Tasks', accuracy: 'First try', bestCombo: 'Best streak', codeRuns: 'Code runs',
   expTitle: 'Save progress', expDesc: 'Your progress will be saved in an encoded file. Send it to your teacher or load it on another device.',
   dlFile: '💾 Download file', copyCode: '📋 Copy code', copied: 'Copied!', saved: 'File saved', dlNo: "File downloads don't work in this view – copy the code and send it to your teacher.",
-  impTitle: 'Load progress', impDesc: 'Choose a progress file or paste a code.', pickFile: '📂 Choose file', pasteCode: 'Paste progress code…', load: 'Load', badCode: 'This is not a valid KapiPasta - Django progress file, or it has been modified.',
+  impTitle: 'Load progress', impDesc: 'Choose a progress file or paste a code.', pickFile: '📂 Choose file', pasteCode: 'Paste progress code…', load: 'Load', badCode: 'This is not a valid CappyPasta - Django progress file, or it has been modified.',
   impQ: 'Load progress of “{name}” ({xp} XP)? Current progress on this device will be replaced.', impOk: 'Progress loaded!',
   tPinSet: 'Set a teacher PIN (at least 6 digits)', tPinWait: 'Too many attempts. Try again in {s} s.', tIntegrity: 'Progress integrity', timeSpent: 'Time', perfectTip: 'Flawless! Every task right at the first try', chapGradeTip: 'Chapter grade: {g} · tasks {d}/{n} ({p}%)', chapGrades: 'Chapter grades',
   tGrades: 'Grade thresholds', tGradesD: 'The lowest share of a chapter’s tasks needed for each grade. After saving, the thresholds go into the unlock code and link (section below) – students who enter that code see your scale. Without a code the default scale applies.', tGradesReset: 'Default', tGrade: 'Grade', tGradesBad: 'Thresholds must increase: 2 < 3 < 4 < 5 < 6',
@@ -139,18 +139,18 @@ const BADGES = [
   { id: 'play', ico: '🏖️', pl: ['Plac zabaw', 'Uruchom własny kod'], en: ['Playground', 'Run your own code'], f: s => s.sbRuns >= 1 },
 ];
 
-/* ===== KapiPasta - Django: teksty nadpisujące wersję React ===== */
+/* ===== CappyPasta - Django: teksty nadpisujące wersję React ===== */
 Object.assign(UI.pl, {
   dbData: 'dane w bazie (przygotowane wcześniej)',
   dbFile: 'dane_w_bazie.py',
-  app: 'KapiPasta - Django', tagline: 'Naucz się Django z kapibarą Kapi',
+  app: 'CappyPasta - Django', tagline: 'Naucz się Django z kapibarą Kapi',
   intro: 'Jestem Kapi <i class=cpy></i> i razem zbudujemy aplikacje internetowe w <b>Django</b>: widoki, adresy URL, szablony, modele i bazę danych, formularze, sesje, logowanie i panel administracyjny. Kod uruchamia się naprawdę – w przeglądarce, z terminalem <code>python manage.py</code>. Przygotujemy się do egzaminu INF.04.',
   st1d: 'Pierwsze kroki z Django', st2d: 'Technikum – programista', st3d: 'Egzamin zawodowy INF.04 i więcej',
   th_informatyk: 'Informatyk', th_informatykd: 'Serwerownia, zgłoszenia i helpdesk', th_lekarz: 'Lekarz', th_lekarzd: 'Przychodnia, pacjenci i wizyty', th_sprzedawca: 'Sprzedawca', th_sprzedawcad: 'Sklep, produkty i koszyk',
   ide_pycharm: 'PyCharm', ide_pycharmd: 'Projekt, Run, Terminal, Database', ide_vscode: 'Visual Studio Code', ide_vscoded: 'Explorer, terminal, pasek aktywności',
   sandboxD: 'Własny projekt Django i skrypty Pythona',
   t_quiz: 'Co wypisze?', t_quizUi: 'Co odpowie serwer?', t_quizTpl: 'Co wyrenderuje?', t_ui: 'Projekt Django', t_api: 'Projekt Django',
-  rtReady: 'Python 3.12 · Django 5.1', rtNote: 'KapiDjango – Django uruchomione w przeglądarce (Pyodide)', rtLoading: 'Ładuję Pythona i Django…', rtFail: 'Nie udało się uruchomić Pythona (brak internetu?). Odśwież stronę.',
+  rtReady: 'Python 3.12 · Django 5.1', rtNote: 'CappyDjango – Django uruchomione w przeglądarce (Pyodide)', rtLoading: 'Ładuję Pythona i Django…', rtFail: 'Nie udało się uruchomić Pythona (brak internetu?). Odśwież stronę.',
   exTalks: '💥 Program zatrzymał się z błędem:', compTalks: '🛠️ Błąd składni (kod się nie uruchomi):', djTalks: '🌐 Django pokazuje błąd:',
   prints: 'Wypisuje:', shows: 'Test mówi:', logicBug: '🤔 Program działa, ale wynik jest zły.',
   tips: ['W Django adres URL trafia do <code>urls.py</code>, a stamtąd do widoku w <code>views.py</code>.', 'Po zmianie modelu: <code>makemigrations</code>, a potem <code>migrate</code>.', '<code>{% csrf_token %}</code> musi być w każdym formularzu POST.', '<code>{{ zmienna }}</code> wypisuje, <code>{% tag %}</code> wykonuje logikę.', '<code>get_object_or_404</code> zamiast try/except DoesNotExist.', 'Hasła zapisuj przez <code>set_password()</code> – nigdy wprost.', 'Szablony aplikacji trzymaj w <code>templates/nazwa_aplikacji/</code>.', '<code>filter()</code> zwraca QuerySet, <code>get()</code> – jeden obiekt albo wyjątek.', 'Po udanym POST zrób <code>redirect()</code> – odświeżenie nie wyśle formularza drugi raz.', 'DEBUG = False na serwerze produkcyjnym!'],
@@ -175,14 +175,14 @@ Object.assign(UI.pl, {
 Object.assign(UI.en, {
   dbData: 'data in the database (prepared earlier)',
   dbFile: 'db_data.py',
-  app: 'KapiPasta - Django', tagline: 'Learn Django with Kapi the capybara',
+  app: 'CappyPasta - Django', tagline: 'Learn Django with Kapi the capybara',
   intro: "I'm Kapi <i class=cpy></i> and together we'll build web applications with <b>Django</b>: views, URLs, templates, models and the database, forms, sessions, logging in and the admin panel. The code really runs – in your browser, with a <code>python manage.py</code> terminal. We'll get ready for the INF.04 exam.",
   st1d: 'First steps with Django', st2d: 'Vocational school – programmer', st3d: 'Professional exam INF.04 and beyond',
   th_informatyk: 'IT technician', th_informatykd: 'Server room, tickets and helpdesk', th_lekarz: 'Doctor', th_lekarzd: 'Clinic, patients and visits', th_sprzedawca: 'Salesperson', th_sprzedawcad: 'Shop, products and cart',
   ide_pycharm: 'PyCharm', ide_pycharmd: 'Project, Run, Terminal, Database', ide_vscode: 'Visual Studio Code', ide_vscoded: 'Explorer, terminal, activity bar',
   sandboxD: 'Your own Django project and Python scripts',
   t_quiz: 'What will it print?', t_quizUi: 'What will the server respond?', t_quizTpl: 'What will it render?', t_ui: 'Django project', t_api: 'Django project',
-  rtReady: 'Python 3.12 · Django 5.1', rtNote: 'KapiDjango – Django running in your browser (Pyodide)', rtLoading: 'Loading Python and Django…', rtFail: 'Could not start Python (no internet?). Reload the page.',
+  rtReady: 'Python 3.12 · Django 5.1', rtNote: 'CappyDjango – Django running in your browser (Pyodide)', rtLoading: 'Loading Python and Django…', rtFail: 'Could not start Python (no internet?). Reload the page.',
   exTalks: '💥 The program stopped with an error:', compTalks: "🛠️ Syntax error (the code won't run):", djTalks: '🌐 Django shows an error:',
   prints: 'It prints:', shows: 'The test says:', logicBug: '🤔 The program runs, but the result is wrong.',
   tips: ['In Django a URL goes to <code>urls.py</code> and from there to a view in <code>views.py</code>.', 'After changing a model: <code>makemigrations</code>, then <code>migrate</code>.', '<code>{% csrf_token %}</code> must be in every POST form.', '<code>{{ variable }}</code> prints, <code>{% tag %}</code> runs logic.', '<code>get_object_or_404</code> instead of try/except DoesNotExist.', 'Store passwords with <code>set_password()</code> – never directly.', 'Keep app templates in <code>templates/app_name/</code>.', '<code>filter()</code> returns a QuerySet, <code>get()</code> – one object or an exception.', 'After a successful POST, <code>redirect()</code> – a refresh will not resend the form.', 'DEBUG = False on a production server!'],

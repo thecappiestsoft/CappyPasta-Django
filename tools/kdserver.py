@@ -1,4 +1,4 @@
-"""Serwer weryfikacji dla tools/build.js: czyta żądania JSON (linia po linii) i uruchamia silnik KapiDjango.
+"""Serwer weryfikacji dla tools/build.js: czyta żądania JSON (linia po linii) i uruchamia silnik CappyDjango.
 To ten sam kod (python/kapidjango/kapi.py), który działa w przeglądarce w Pyodide."""
 import json
 import os

@@ -1,4 +1,4 @@
-"""Operacje migracji. W KapiDjango przechowują stan (pola) i potrafią się opisać jak w Django 5."""
+"""Operacje migracji. W CappyDjango przechowują stan (pola) i potrafią się opisać jak w Django 5."""
 
 
 class Operation:

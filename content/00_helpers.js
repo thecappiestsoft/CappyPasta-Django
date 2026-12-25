@@ -1,7 +1,7 @@
-// Pomocnicze funkcje do treści kursu KapiPasta - Django (PL + EN w jednym pliku).
+// Pomocnicze funkcje do treści kursu CappyPasta - Django (PL + EN w jednym pliku).
 // Teksty: T('polski', 'English') albo krótko w jednym napisie «polski|English».
 // Kod: c`...` (String.raw) – \n zostaje jako \n w kodzie Pythona; `\`` daje `, a `\${` daje ${.
-// Po zmianach: node tools/build.js   (sprawdza KAŻDE zadanie silnikiem KapiDjango i zapisuje js/data/course.js)
+// Po zmianach: node tools/build.js   (sprawdza KAŻDE zadanie silnikiem CappyDjango i zapisuje js/data/course.js)
 /* eslint-disable no-unused-vars */
 const Q_OUT = T('Co wypisze program?', 'What will the program print?');
 const Q_RESP = T('Co odpowie serwer? (status i tekst strony)', 'What will the server respond? (status and page text)');

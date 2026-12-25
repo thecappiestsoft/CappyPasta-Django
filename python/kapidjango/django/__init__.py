@@ -1,4 +1,4 @@
-"""KapiDjango – lekki podzbiór Django 5.x w czystym Pythonie (dla KapiPasta - Django).
+"""CappyDjango – lekki podzbiór Django 5.x w czystym Pythonie (dla CappyPasta - Django).
 Importy jak w prawdziwym Django: from django.db import models, from django.shortcuts import render ..."""
 VERSION = (5, 1, 0, 'final', 0)
 __version__ = '5.1'

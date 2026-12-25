@@ -6,7 +6,7 @@ from django.utils.crypto import constant_time_compare, get_random_string
 
 UNUSABLE_PASSWORD_PREFIX = '!'
 # Prawdziwe Django 5.1 używa 870000 iteracji. W przeglądarce byłoby to za wolne,
-# więc KapiDjango liczy mniej (format zapisu jest taki sam: algorytm$iteracje$sól$skrót).
+# więc CappyDjango liczy mniej (format zapisu jest taki sam: algorytm$iteracje$sól$skrót).
 ITERATIONS = 1000
 
 

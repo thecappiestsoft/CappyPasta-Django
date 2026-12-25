@@ -1,4 +1,4 @@
-"""Silnik migracji KapiDjango: wczytywanie plików migracji, wykrywanie zmian, zapis plików i budowa tabel."""
+"""Silnik migracji CappyDjango: wczytywanie plików migracji, wykrywanie zmian, zapis plików i budowa tabel."""
 import copy
 import datetime
 import importlib

@@ -329,5 +329,5 @@ def reverse_lazy(*a, **k):
 
 
 def clear_url_caches():
-    """Jak w Django; KapiDjango buduje resolver przy każdym żądaniu, więc nie ma czego czyścić."""
+    """Jak w Django; CappyDjango buduje resolver przy każdym żądaniu, więc nie ma czego czyścić."""
     return None
