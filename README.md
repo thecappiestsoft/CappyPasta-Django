@@ -1,6 +1,6 @@
 # CappyPasta - Django 🐍🦫
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – Django na CappySoft.pl](https://cappysoft.pl/2026/11/29/kapipasta-django/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPasta – Django na CappySoft.pl](https://cappysoft.pl/2026/11/29/cappypasta-django/)
 
 Aplikacja do nauki **Django** z grywalizacją i kapibarą Kapi – pod egzamin zawodowy **INF.04**. Wygląda jak IDE – domyślnie **PyCharm**, do wyboru **Visual Studio Code** – ma **15 działów, 50 lekcji i 600 zadań** (PL + EN). Kod uczniów uruchamia się naprawdę, w przeglądarce: prawdziwy Python (Pyodide) i silnik **CappyDjango** – podzbiór Django 5.1 napisany w czystym Pythonie, z tymi samymi ścieżkami importów (`django.db.models`, `django.shortcuts`, `django.test`…).
 
