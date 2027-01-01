@@ -1,7 +1,7 @@
 {
   "name": "cappypasta-django",
   "productName": "CappyPasta-Django",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Nauka Django pod INF.04: modele, widoki, szablony, formularze i logowanie, z terminalem, bazą SQLite i Postmanem w przeglądarce. Za darmo, bez logowania.",
   "main": "main.js",
